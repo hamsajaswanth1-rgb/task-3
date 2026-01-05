@@ -1,0 +1,162 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+.headsmallbox {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    gap: 10px;
+}
+.headfullbox {
+    background-color: rgb(85, 158, 201);
+    display: flex;
+    justify-content: space-around;
+    width: 100vw;
+    background-size: cover;
+    position: sticky;
+    top: 0;
+}
+nav {
+    background-color: antiquewhite;
+    background-size: cover;
+    color: #000033;
+    display: flex;
+    justify-content: center;
+}
+.list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    list-style-type: none;
+    padding: 25px;
+}
+.listitems {
+    border: 3px solid black;
+    border-radius: 8px;
+    padding: 15px;  
+    margin: 15px;
+}
+a {
+    text-decoration: none;
+}
+
+.buslogo {
+    height: 84vh;
+    width: 60vw;
+}
+    
+.containerbus {
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+    align-items: center;
+}
+.buspara {
+    font-size: 30px;
+    font-family: "Delius", cursive;
+}
+.chat {
+    height: 80px;
+    width: 80px;
+    position: fixed;
+    bottom: 0;
+    left: 95%;
+}
+.secondpage {
+    height: 100vh;
+    width: 100vw;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    flex-wrap: wrap;
+}
+.toursboxcontainer {
+    background-color: aliceblue;
+    height: 400px;
+    width: 500px;
+    flex-wrap: wrap;
+    padding: 15px;
+    margin: 10px;
+    background-size: cover;
+    text-align: center;
+    box-shadow: 3px 3px 20px 4px black;
+}
+.secondpagebox {
+    height: 150px;
+    width: 200px;
+    border-radius: 10px;
+    border: 1px solid black;
+    text-align: center;
+}
+.secondpagetourdetails {
+    align-items: center;
+    list-style-type: none;
+}
+.secondboxlist {
+    display: flex;
+    gap: 5%;
+    padding: 15px;
+    justify-content: center;
+}
+.customerreview {
+    display: flex;
+    justify-content: center;
+    font-size: 35px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.customerpageback {
+    padding: 20px;
+}
+
+.customerbox {
+    background-color: #e1ede6;
+    padding: 10px;
+    text-align: center;
+}
+.customerboxpara {
+    padding: 15px;
+}
+.starlogo {
+    height: 50px;
+}
+.gridboxes1 {
+    display: grid;
+    grid-template-columns: 250px 250px;
+    grid-gap: 20px;
+    align-self: flex-start;
+    justify-content:start;
+}
+.gridboxes2 {
+    display: grid;
+    grid-template-columns: 250px 250px;
+    grid-gap: 20px;
+    align-self: center;
+    justify-content:center;
+}
+.gridboxes3 {
+    display: grid;
+    grid-template-columns: 250px 250px;
+    grid-gap: 20px;
+    align-self: flex-end;
+    justify-content:flex-end;
+}
+.foot {
+    background-color: #c4adb3;
+    background-size: cover;
+    display: flex;
+    justify-content: space-around;
+}
+.buttologo {
+    border: 2px solid black;
+    border-radius: 10px;
+    height: 40px;
+    width: 100px;
+    text-align: center;
+}
+.buttologo:hover {
+    background-color: aqua;
+    color: rgba(46, 44, 44, 0.39);
+}
